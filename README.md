@@ -23,10 +23,6 @@ This project explores the association between county‑level air quality (AQI) a
 3. When stratifying counties by census region, offsetting regional patterns appear. The relationship between AQI and mortality differs among regions, indicating strong regional confounding effects.
 4. Extending analysis to 2015‑2020 helps verify whether this pattern is stable over multiple years.
 
-## Project Content in this Folder
-- [`CISC7204‑Assgn01‑MC651943‑PreliminaryProjectProposal`](./CISC7204-Assgn01-MC651943-PreliminaryProjectProposal): Preliminary proposal, 2015 single‑year analysis
-- [`CISC7204‑Assgn02‑Pair01‑RevisedProjectProposal`](./CISC7204-Assgn02-Pair01-RevisedProjectProposal): Revised multi‑year proposal (2015‑2020), regional analysis & interactive dashboard plan
-
 ## Work Division
 - **LENG YU (MC651943)**: EPA dataset download and cleaning; scatter & quartile visualizations; Dash dashboard layout and callback design; project coordinator & liaison.
 - **LIU YANGSHAN (MC649554)**: CDC WONDER data query & export; mortality table cleaning; AQI‑category visualization; dashboard testing and deployment.
